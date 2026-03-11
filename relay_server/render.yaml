@@ -1,0 +1,9 @@
+# Render.com — Blueprint: New → Blueprint → dán repo chứa thư mục này
+services:
+  - type: web
+    name: printshare-relay
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health

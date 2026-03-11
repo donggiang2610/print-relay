@@ -1,0 +1,49 @@
+═══════════════════════════════════════════════════════════
+  CÁCH CÓ LINK RELAY (HTTPS) — KHÔNG CẦN BIẾT CODE
+═══════════════════════════════════════════════════════════
+
+Cách dễ nhất: dùng Render.com (miễn phí, có HTTPS sẵn).
+
+BƯỚC 1 — Tạo tài khoản
+  • Vào https://render.com  → Sign up (dùng Gmail được).
+
+BƯỚC 2 — Đưa code relay lên GitHub (một lần)
+  • Nếu repo ĐANG TRỐNG (trang "Quick setup") — mở file DUA_LEN_GITHUB.txt
+    trong thư mục relay_server: kéo thả 4 file lên web HOẶC chạy PUSH_LEN_GITHUB.bat.
+  • Cần đủ 4 file ở GỐC repo: render.yaml, Dockerfile, relay_app.py, requirements.txt
+
+BƯỚC 3 — Render chạy relay giúp bạn
+  • Vào Render → Dashboard → New + → Blueprint.
+  • Connect GitHub → chọn repo vừa tạo.
+  • Ô "Blueprint Path" bắt buộc ghi ĐÚNG:
+        render.yaml
+    (có dấu chấm trước yaml — KHÔNG ghi "renderyaml").
+    Nếu bạn để file trong thư mục con relay_server thì ghi:
+        relay_server/render.yaml
+  • Apply → đợi vài phút Deploy thành công.
+
+  --- NẾU BÁO LỖI "render.yaml not found" ---
+  • Sửa Blueprint Path thành render.yaml (hoặc relay_server/render.yaml).
+  • Trên GitHub repo, mở tab Code — phải thấy file render.yaml ở đúng chỗ
+    (root repo hoặc trong relay_server/). Nếu chưa có → upload lại file đó.
+
+BƯỚC 4 — Lấy link
+  • Trên Render, service vừa tạo có dạng:
+      https://printshare-relay-xxxx.onrender.com
+  • Copy link ĐÓ (bỏ dấu / ở cuối nếu có).
+  • Dán vào file RelayURL.txt trong thư mục Print Share (một dòng duy nhất).
+
+Xong. Mọi máy dùng chung link đó.
+
+Lưu ý: Gói free Render khi không ai dùng sẽ "ngủ" — lần đầu gọi sau đó
+có thể chờ 30–60 giây. Sau đó dùng bình thường.
+
+═══════════════════════════════════════════════════════════
+  Cách khác (nếu không muốn GitHub)
+═══════════════════════════════════════════════════════════
+
+Trên Render: New + → Web Service → chọn repo public có sẵn Dockerfile,
+hoặc "Build and deploy from a Git repository" với repo bạn đã upload.
+
+Không có GitHub: nhờ người quen tạo repo hộ, hoặc dùng GitHub Desktop
+kéo thả thư mục relay_server lên.

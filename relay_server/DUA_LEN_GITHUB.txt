@@ -1,0 +1,42 @@
+══════════════════════════════════════════════════════════════
+  REPO GITHUB ĐANG TRỐNG — ĐƯA FILE RELAY LÊN (2 CÁCH)
+══════════════════════════════════════════════════════════════
+Repo của bạn: https://github.com/donggiang2610/print-relay
+Phải có ít nhất 4 file sau ở THƯ MỤC GỐC repo:
+  • render.yaml
+  • Dockerfile
+  • relay_app.py
+  • requirements.txt
+
+──────────────────────────────────────────────────────────────
+  CÁCH 1 — Kéo thả trên web (dễ nhất, không cần Git)
+──────────────────────────────────────────────────────────────
+1. Mở trình duyệt:
+   https://github.com/donggiang2610/print-relay
+
+2. Click dòng chữ xanh "uploading an existing file"
+   (hoặc Add file → Upload files).
+
+3. Mở thư mục relay_server trên máy bạn, KÉO THẢ 4 file vào trang GitHub:
+     render.yaml
+     Dockerfile
+     relay_app.py
+     requirements.txt
+
+4. Xuống dưới, ô "Commit changes" → ghi chú tùy → nút xanh Commit.
+
+5. Vào lại repo — phải thấy 4 file. Xong.
+
+6. Lên Render → Blueprint → Blueprint Path gõ:  render.yaml  → Retry.
+
+──────────────────────────────────────────────────────────────
+  CÁCH 2 — Dùng file PUSH_LEN_GITHUB.bat (cần cài Git)
+──────────────────────────────────────────────────────────────
+1. Cài Git: https://git-scm.com/download/win
+
+2. Chuột phải vào PUSH_LEN_GITHUB.bat → Run as administrator
+   (hoặc mở CMD trong thư mục relay_server rồi chạy bat).
+
+3. Làm theo hướng dẫn trên màn hình.
+
+══════════════════════════════════════════════════════════════
